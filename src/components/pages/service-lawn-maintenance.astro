@@ -12,7 +12,7 @@ import { RATING, REVIEW_COUNT, REVIEWS_URL } from '../../lib/reviews';
       <div class="shgrid">
         <div style="display: flex; flex-direction: column; gap: 20px">
           <p class="eb">Landscape maintenance</p>
-          <h1 class="hd sh1">Lawn care that keeps your yard looking cared for</h1>
+          <h1 class="hd sh1">Lawn care &amp; landscape maintenance in Central NJ</h1>
           <p class="lede">Lawn maintenance and mowing, bush and tree trimming, leaf, fall and spring cleanups, mulch installation and weeding, for yards we've built and yards we haven't. Homes and commercial properties.</p>
           <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; margin-top: 4px">
             <a href="#quote" class="btn btn-g">Get a maintenance quote <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"></path></svg></a>
@@ -53,6 +53,27 @@ import { RATING, REVIEW_COUNT, REVIEWS_URL } from '../../lib/reviews';
             <li><span class="n">02</span><p><b>Written quote</b><span>You get a clear quote for the services you choose.</span></p></li>
             <li><span class="n">03</span><p><b>Regular care</b><span>Our crew keeps your lawn and beds looking cared for through the season.</span></p></li>
           </ol>
+        </section>
+        <section id="seasons">
+          <h2 class="ah2">Your lawn care, season by season</h2>
+          <p class="tx">What we take care of through the year. We agree the exact services and schedule with you at the free visit.</p>
+          <div class="inc">
+            <div><span class="cb"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><p><b>Spring</b><span>Spring cleanup to clear winter debris and tidy the beds, fresh mulch, weeding, and mowing as the grass starts to grow.</span></p></div>
+            <div><span class="cb"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><p><b>Summer</b><span>Regular mowing with neat edges along beds, walkways and driveways, bush trimming and weeding.</span></p></div>
+            <div><span class="cb"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><p><b>Fall</b><span>Leaf cleanups as the leaves come down, a fall cleanup at the end of the season, and mowing until the grass stops growing.</span></p></div>
+            <div><span class="cb"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><p><b>Winter</b><span>Snow removal is a separate service, with seasonal snow contracts. See <a href="/services/snow-removal">snow removal</a>.</span></p></div>
+            <div><span class="cb"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><p><b>Any time of year</b><span>Bush and tree trimming when shrubs get overgrown or branches need cutting back.</span></p></div>
+          </div>
+        </section>
+        <section id="pricing">
+          <h2 class="ah2">How pricing works</h2>
+          <p class="tx">There is no one-size price for lawn care. After a free visit, you get a written quote for the services you choose and the schedule we agree, so you know the cost before we start.</p>
+          <div class="inc">
+            <div><span class="cb"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><p><b>Size of the lawn and beds</b><span>A bigger lawn and more beds take longer to mow, trim and keep weeded.</span></p></div>
+            <div><span class="cb"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><p><b>The services you choose</b><span>You pick from mowing, trimming, cleanups, mulch and weeding, and only pay for what you need.</span></p></div>
+            <div><span class="cb"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><p><b>How often we come</b><span>The schedule we agree with you sets how many visits there are in the season.</span></p></div>
+            <div><span class="cb"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><p><b>Where the yard starts</b><span>An overgrown yard may need a one-time cleanup before regular care begins.</span></p></div>
+          </div>
         </section>
         <section id="work">
           <h2 class="ah2">Recent Eurostyle projects</h2>
@@ -129,7 +150,7 @@ import { RATING, REVIEW_COUNT, REVIEWS_URL } from '../../lib/reviews';
           </nav>
         </section>
       </div>
-      <Sidebar toc={[{"href": "#included", "label": "What's included"}, {"href": "#how", "label": "How it works"}, {"href": "#work", "label": "Recent work"}, {"href": "#reviews", "label": "Reviews"}, {"href": "#questions", "label": "Questions"}, {"href": "#towns", "label": "Towns we serve"}, {"href": "#more", "label": "Other services"}]} why={[{"title": "One local team", "text": "Based in Sayreville. The same crew on every visit."}, {"title": "Homes &amp; commercial properties", "text": "Grounds care for houses and businesses."}, {"title": "Free on-site consultation", "text": "No cost, no obligation."}, {"title": "Licensed &amp; insured", "text": "Peace of mind on every job."}]} />
+      <Sidebar toc={[{"href": "#included", "label": "What's included"}, {"href": "#how", "label": "How it works"}, {"href": "#seasons", "label": "Season by season"}, {"href": "#pricing", "label": "How pricing works"}, {"href": "#work", "label": "Recent work"}, {"href": "#reviews", "label": "Reviews"}, {"href": "#questions", "label": "Questions"}, {"href": "#towns", "label": "Towns we serve"}, {"href": "#more", "label": "Other services"}]} why={[{"title": "One local team", "text": "Based in Sayreville. The same crew on every visit."}, {"title": "Homes &amp; commercial properties", "text": "Grounds care for houses and businesses."}, {"title": "Free on-site consultation", "text": "No cost, no obligation."}, {"title": "Licensed &amp; insured", "text": "Peace of mind on every job."}]} />
     </div>
   </div>
   <QuoteSection eyebrow={"Free on-site consultation"} title={"Get a landscape maintenance quote"} lede={"Tell us about your lawn and we'll call you to book a free on-site visit."} formId={"svc2-lawn-maintenance"} source={"service-lawn-maintenance"} service={"Lawn maintenance"} />

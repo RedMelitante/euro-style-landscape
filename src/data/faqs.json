@@ -924,5 +924,59 @@
       "q": "Which areas do you serve?",
       "a": "We're based in Sayreville and work in towns across Middlesex, Monmouth and Union counties, including Old Bridge, East Brunswick, Woodbridge, Marlboro and Freehold."
     }
+  ],
+  "guide-french-drain-cost": [
+    {
+      "q": "How much does a French drain cost in NJ?",
+      "a": "It depends on the length, depth, soil and where the water needs to go. We walk your property with you and give you a detailed written quote for your yard, free."
+    },
+    {
+      "q": "Is a French drain the right fix for my yard?",
+      "a": "Not always. Depending on where the water collects, a dry well, regrading, a dry creek bed or a sump pump may suit better. We recommend the option that fits after we see the yard."
+    },
+    {
+      "q": "Do you also install dry wells and sump pumps?",
+      "a": "Yes. We install French drains, dry wells, sump pumps and dry creek beds. See our drainage services."
+    },
+    {
+      "q": "Is the visit really free?",
+      "a": "Yes. We visit your property, talk through what you need and follow up with a detailed written quote. There's no charge and no obligation."
+    }
+  ],
+  "guide-paver-patio-cost": [
+    {
+      "q": "How much does a paver patio cost in NJ?",
+      "a": "It depends on the size, shape, pavers and the site. We walk your property with you and give you a detailed written quote, free."
+    },
+    {
+      "q": "Will I see a design before you build?",
+      "a": "Yes. For new patios we can show you a 3D design, and you get a detailed written quote before any work begins."
+    },
+    {
+      "q": "Do you seal pavers?",
+      "a": "Yes. Paver sealing is one of our services. See pavers & patios."
+    },
+    {
+      "q": "Can you build a raised patio with steps?",
+      "a": "Yes. We build raised paver patios with steps, and can add step and paver lighting."
+    }
+  ],
+  "guide-retaining-wall-cost": [
+    {
+      "q": "How much does a retaining wall cost in NJ?",
+      "a": "It depends on the height, length, materials and the site. We walk your property with you and give you a detailed written quote, free."
+    },
+    {
+      "q": "Do I need a permit for a retaining wall in NJ?",
+      "a": "It depends on your town and the height of the wall. Check with your town's building department; taller walls often need a permit. We can talk it through at the visit."
+    },
+    {
+      "q": "Can you add lighting, steps or a seat wall?",
+      "a": "Yes. We can add wall lighting, steps, seat walls, and railings or fencing on the wall. See our retaining wall services and landscape lighting."
+    },
+    {
+      "q": "Will I see a design first?",
+      "a": "For new walls we can show you a 3D design, and you get a detailed written quote before any work begins."
+    }
   ]
 }

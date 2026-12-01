@@ -1,0 +1,28 @@
+---
+// /guides: the cost guides hub (SEO update Nov 27–Dec 1 2026). Body: src/components/pages/guides.astro.
+// Indexable, in the sitemap. JSON-LD: CollectionPage + BreadcrumbList. Quote form source="guides".
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Guides from '../../components/pages/guides.astro';
+import { guideHref, guides } from '../../lib/guides';
+import { breadcrumbs } from '../../lib/schema';
+
+const site = Astro.site!;
+const description = 'Cost guides for New Jersey homeowners: French drains, retaining walls and paver patios. What affects the price, and how to get a free written quote.';
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'CollectionPage',
+      name: 'Landscaping guides for NJ homeowners',
+      description,
+      url: new URL('/guides', site).href,
+      publisher: { '@type': 'LandscapingBusiness', '@id': new URL('/#business', site).href, name: 'Eurostyle Landscape', url: site.href },
+      hasPart: guides.map((g) => ({ '@type': 'Article', headline: g.headline, url: new URL(guideHref(g.slug), site).href })),
+    },
+    breadcrumbs(site, ['Guides', '/guides']),
+  ],
+};
+---
+<BaseLayout title="Landscaping Guides for NJ Homeowners | Eurostyle Landscape" description={description} current="none" jsonLd={jsonLd}>
+  <Guides />
+</BaseLayout>

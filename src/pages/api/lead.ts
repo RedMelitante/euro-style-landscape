@@ -27,7 +27,7 @@ import { TOWN_SOURCES } from '../../lib/towns';
 import { SERVICE_SOURCES } from '../../lib/servicePages';
 
 // Hidden `source` on the main website pages' quote forms (update 6-7 designs).
-const SITE_SOURCES = ['home', 'about', 'contact', 'our-work', 'services', 'service-areas', 'who-we-serve'];
+const SITE_SOURCES = ['home', 'about', 'contact', 'our-work', 'services', 'service-areas', 'who-we-serve', 'guides', 'guide-french-drain-cost', 'guide-retaining-wall-cost', 'guide-paver-patio-cost'];
 
 /** Older service names still accepted, so a page cached before Updates 4 and 8 can still send a lead. */
 const LEGACY_SERVICES = ['Outdoor backyard design', 'Pavers', 'Outdoor kitchen', 'Retaining wall', 'Decks', 'Asphalt repair & patching', 'Carpentry: railings & repairs', 'Lawn mowing & edging', 'Fertilization', 'Aeration', 'Shrub & hedge trimming', 'Mulching & bed maintenance', 'Spring & fall cleanup'];
