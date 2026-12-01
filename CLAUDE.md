@@ -150,14 +150,28 @@ token, build and push, and the owner deploys from their computer.
   Google Business Profile's Maps CID link. The NJ HIC number (`LICENSE`) is in every footer's copyright line, the
   Contact page and the "Are you licensed and insured?" FAQ answers (keep `src/data/faqs.json` in step). NJ law requires
   it in all advertisements.
+- SEO update (Nov 27–Dec 1 2026, `SEO-UPDATE-NOV27-DEC1.md`): new titles (60 characters or fewer) on Home, Services,
+  `/service-areas` and 9 service pages; service-and-area H1s on all 14 service pages; the Construction page opens with
+  "Our hardscape services" (7 blocks linking the build pages); Landscape maintenance has "Your lawn care, season by
+  season" and "How pricing works"; the Home construction rows link their service pages.
+- Cost guides: `/guides` (hub, CollectionPage JSON-LD) and `/guides/french-drain-cost-nj`, `/guides/retaining-wall-cost-nj`,
+  `/guides/paver-patio-cost-nj` (Article + BreadcrumbList + FAQPage) from `src/pages/guides/` and `src/lib/guides.ts`,
+  bodies in `src/components/pages/guide*.astro`. No dollar figures, on purpose. Forms send `source` `guides` or
+  `guide-<key>` and preselect the guide's service. Linked from the footer Company column ("Guides") and the "Wondering
+  what it costs?" line on Drainage, Retaining walls and Pavers & patios.
+- The SEO handoff designs still say "Euro Style Landscape", 87 reviews and no street address or HIC number: the live
+  site's Eurostyle name, review count, address and HIC number win (rule 1).
 - `/privacy-policy` and `/terms` use `BaseLayout minimal` (logo + "Back to website"); keep their live text.
 
-## Open items (as of 2026-11-23)
+## Open items (as of 2026-12-01)
 
 - Client to confirm (update 10): that he builds decks (decks aren't on his list of construction services, but the
   new /services/decks page and the "Deck installation" form option say he does), and whether he offers lawn aeration
   and fertilization, which the older "Local know-how" text on six town pages mentions (East Brunswick, Freehold,
   Manalapan, Marlboro, Old Bridge, Woodbridge).
+- Client to confirm (SEO update): snow removal contract terms and response times, whether he offers aeration and
+  overseeding (left out of the lawn care season plan on purpose), and whether he builds decks.
+- After the SEO update goes live: request indexing in Search Console for the 4 guide pages and the changed service pages.
 - After update 10 goes live: request indexing in Google Search Console for the 5 new service URLs and the Monroe,
   Marlboro, Manalapan, Freehold and East Brunswick pages.
 

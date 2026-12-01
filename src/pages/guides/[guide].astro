@@ -1,0 +1,45 @@
+---
+// Cost guides (/guides/<slug>): the service-page layout (hero, article + sticky sidebar, quote form).
+// SEO values in src/lib/guides.ts; bodies in src/components/pages/guide-<key>.astro.
+// Indexable, in the sitemap, with Article, BreadcrumbList and FAQPage JSON-LD (no review markup).
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { guideHref, guides, type Guide } from '../../lib/guides';
+import { breadcrumbs, faqPage } from '../../lib/schema';
+import type { AstroComponentFactory } from 'astro/runtime/server/index.js';
+
+const bodies = import.meta.glob<{ default: AstroComponentFactory }>('../../components/pages/guide-*.astro', { eager: true });
+
+export function getStaticPaths() {
+  return guides.map((guide) => ({ params: { guide: guide.slug }, props: { guide } }));
+}
+
+interface Props {
+  guide: Guide;
+}
+
+const { guide } = Astro.props;
+const Body = bodies[`../../components/pages/guide-${guide.key}.astro`]?.default;
+if (!Body) throw new Error(`Missing page body for guide ${guide.key}`);
+
+const site = Astro.site!;
+const url = new URL(guideHref(guide.slug), site).href;
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Article',
+      headline: guide.headline,
+      description: guide.description,
+      url,
+      mainEntityOfPage: url,
+      inLanguage: 'en-US',
+      publisher: { '@type': 'LandscapingBusiness', '@id': new URL('/#business', site).href, name: 'Eurostyle Landscape', url: site.href },
+    },
+    breadcrumbs(site, ['Guides', '/guides'], [guide.headline, guideHref(guide.slug)]),
+    faqPage(`guide-${guide.key}`),
+  ],
+};
+---
+<BaseLayout title={guide.title} description={guide.description} current="none" jsonLd={jsonLd}>
+  <Body />
+</BaseLayout>
