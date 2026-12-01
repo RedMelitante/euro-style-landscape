@@ -1,4 +1,4 @@
-# Euro Style Landscape website: notes for Claude
+# Eurostyle Landscape website: notes for Claude
 
 The live site is https://eurostylelandscape.com. The business name is **Eurostyle Landscape** (one word: the DBA on
 the NJ HIC registration and the Google Business Profile name); the legal name is SN Landscaping LLC. This repo's `main` branch is the real source and matches what is
@@ -57,8 +57,9 @@ On Windows PowerShell use `npm.cmd` / `npx.cmd`.
    run a clean `npm run build` before any deploy. The Meta dataset only accepts events from
    eurostylelandscape.com.
 5. **This repo is public.** Don't commit `.env`, tokens or anyone's account login email. The street address
-   (`STREET_ADDRESS` in `src/lib/site.ts`) was approved for the website on 2026-11-21; it stays hidden on the Google
-   Business Profile (service-area business), so don't show it there.
+   (`STREET_ADDRESS` in `src/lib/site.ts`) was approved for the website on 2026-11-21. Since 2026-12-01 it is also
+   shown on the Google Business Profile (66 Douglas St, Sayreville, NJ 08872, with the service areas kept), so the
+   website, schema and GBP use the same address.
 6. Check results yourself before reporting them (open the live page, read the Worker log with
    `npx wrangler tail euro-style-landscape`).
 

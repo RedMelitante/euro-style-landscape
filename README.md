@@ -1,4 +1,4 @@
-# Euro Style Landscape website
+# Eurostyle Landscape website
 
 Astro build of the approved designs in `../euro-style-landscape-website-handoff` (see its `HANDOFF.md`).
 
