@@ -1,5 +1,5 @@
 /**
- * Euro Style Landscape — lead backup (Google Apps Script).
+ * Eurostyle Landscape — lead backup (Google Apps Script).
  *
  * The website sends a lead here ONLY when GoHighLevel can't be reached. The script
  * emails it from the Google account that deploys it and adds a row to the "Leads" sheet.
