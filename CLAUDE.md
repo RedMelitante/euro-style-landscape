@@ -121,15 +121,15 @@ token, build and push, and the owner deploys from their computer.
   it's the card title); photos he didn't name have a short title plus a one-sentence description (`.phd`), and the alt
   text is that sentence.
 - FAQPage JSON-LD comes from `src/data/faqs.json`: when you change a question on a page, change it there too.
-- 14 services in two groups (`src/data/service-pages.json`, in menu order, each with `group`; update 10):
-  **Build**: Construction & landscape construction, Pavers & patios, Retaining walls, Masonry, Decks, Outdoor kitchens,
-  Landscape lighting, Drainage, Fencing; **Care**: Landscape maintenance (`/services/lawn-maintenance`), Cleanups &
+- 16 services in two groups (`src/data/service-pages.json`, in menu order, each with `group`; update 10, plus Landscape
+  design and Driveways in the Dec 2 SEO update): **Build**: Construction & landscape construction, Landscape design,
+  Pavers & patios, Driveways, Retaining walls, Masonry, Decks, Outdoor kitchens, Landscape lighting, Drainage, Fencing; **Care**: Landscape maintenance (`/services/lawn-maintenance`), Cleanups &
   property refresh, Snow removal, Planting & landscape install, Commercial services. The header Services dropdown is a
   2-column Build / Care grid (`.dd-menu.svc`), and the mobile menu (`.msh`) and footer (`.fth`) have the same headings
   (`serviceGroups` in `src/lib/servicePages.ts`). 19 towns (`src/data/towns.json`). Header, footer, Services page, Home,
   "Other services" and "Other towns we serve" follow those lists. The header button says "Get a free quote".
-- The 19 town pages and About each list all 14 services as cards (same text on every town page); the Construction page
-  links to the five build pages ("See the pages for:"), and the related service pages carry "Recent work nearby" /
+- The 19 town pages and About each list all 16 services as cards (same text on every town page); the Construction page
+  opens with "Our design and hardscape services" (9 blocks), and the related service pages carry "Recent work nearby" /
   "We work in" lines linking the Monroe, Marlboro, Manalapan, Freehold and East Brunswick pages.
 - The quote form's service options are in `src/data/services.json`; `/api/lead` also accepts the older names in
   `LEGACY_SERVICES`. `QuoteForm` takes an optional `cta` (submit label, default "Book my free consultation"; the free
@@ -159,11 +159,18 @@ token, build and push, and the owner deploys from their computer.
   bodies in `src/components/pages/guide*.astro`. No dollar figures, on purpose. Forms send `source` `guides` or
   `guide-<key>` and preselect the guide's service. Linked from the footer Company column ("Guides") and the "Wondering
   what it costs?" line on Drainage, Retaining walls and Pavers & patios.
-- The SEO handoff designs still say "Euro Style Landscape", 87 reviews and no street address or HIC number: the live
-  site's Eurostyle name, review count, address and HIC number win (rule 1).
+- SEO update (Dec 2 2026, `SEO-UPDATE-DEC2.md`): `/services/driveways` and `/services/landscape-design`; Masonry concrete,
+  Outdoor kitchens pergola, Fencing types, Drainage cost, Lighting gallery groups, Planting sod and Commercial
+  properties sections; Edison, Old Bridge, Woodbridge, Perth Amboy and Sayreville rebuilt with local photos first and a
+  short local FAQ; driveways in every services FAQ; no aeration or fertilization anywhere; 96 reviews; every title in
+  the handoff's table.
+- The SEO handoff designs say "Euro Style Landscape" in page text (the Dec 2 notes keep it until the client confirms)
+  and have no street address or HIC number: the live site's Eurostyle name, address and HIC number win (rule 1). The
+  page bodies were re-converted from the Dec 2 designs and those live edits re-applied (`Eurostyle`, the HIC number in
+  the licensed-and-insured answers, `{LOCATION}` on Home); Contact keeps its live body.
 - `/privacy-policy` and `/terms` use `BaseLayout minimal` (logo + "Back to website"); keep their live text.
 
-## Open items (as of 2026-12-01)
+## Open items (as of 2026-12-02)
 
 - Client to confirm (update 10): that he builds decks (decks aren't on his list of construction services, but the
   new /services/decks page and the "Deck installation" form option say he does), and whether he offers lawn aeration
@@ -171,6 +178,10 @@ token, build and push, and the owner deploys from their computer.
   Manalapan, Marlboro, Old Bridge, Woodbridge).
 - Client to confirm (SEO update): snow removal contract terms and response times, whether he offers aeration and
   overseeding (left out of the lawn care season plan on purpose), and whether he builds decks.
+- Client to confirm (Dec 2): price ranges and the materials and brands he uses, Perth Amboy job photos, and whether to use
+  "Eurostyle Landscape" in the page text (the site already does, since the rename commit).
+- After the Dec 2 update goes live: request indexing for /services/driveways, /services/landscape-design and the Perth
+  Amboy, Sayreville, Edison, Old Bridge and Woodbridge pages.
 - After the SEO update goes live: request indexing in Search Console for the 4 guide pages and the changed service pages.
 - After update 10 goes live: request indexing in Google Search Console for the 5 new service URLs and the Monroe,
   Marlboro, Manalapan, Freehold and East Brunswick pages.
@@ -184,7 +195,7 @@ token, build and push, and the owner deploys from their computer.
   isn't one of the listed services), any other commercial audiences for Who We Serve (HOAs, retail, offices),
   "Belgian" vs "Belgium" block, whether "Property refresh" stays in the new-client offer, names for the photos
   without owner names, and whether to keep "Eurostyle" inside Jennifer W.'s quote (written as she posted it).
-- Reviews are a snapshot (4.9 from 91, 2026-11-21). Pulling them live needs a Google Places API key.
+- Reviews are a snapshot (4.9 from 96, per the Dec 2 handoff). Pulling them live needs a Google Places API key.
 - The Google Apps Script backup (`docs/google-apps-script-lead-backup.gs`) now has Property type and Source columns;
   paste the new version into the script and redeploy it for the backup sheet to show them.
 - No ads point at the campaign pages yet.
