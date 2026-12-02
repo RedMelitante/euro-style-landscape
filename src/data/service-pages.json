@@ -9,14 +9,34 @@
     "description": "Paver patios, retaining walls, decks, masonry, outdoor kitchens, concrete and asphalt, designed and built by one local team. Free on-site consultation."
   },
   {
+    "key": "landscape-design",
+    "menu": "Landscape design",
+    "group": "build",
+    "name": "Landscape design",
+    "serviceType": "Landscape design",
+    "areaServed": "counties",
+    "title": "Landscape Design in Central NJ | Eurostyle Landscape",
+    "description": "Landscape design in New Jersey: we plan your yard around how you want to use it and show you a 3D design and a written quote before anything is built. Free on-site consultation."
+  },
+  {
     "key": "pavers-patios",
     "menu": "Pavers & patios",
     "group": "build",
     "name": "Pavers & patios",
     "serviceType": "Pavers & patios",
     "areaServed": "counties",
-    "title": "Paver Patios, Walkways & Driveways | Eurostyle Landscape",
+    "title": "Paver Patio Contractor in NJ | Eurostyle Landscape",
     "description": "Paver patios, raised patios, walkways, driveways, steps and paver sealing for homes in Middlesex, Monmouth and Union County, NJ. Free on-site consultation and 3D design."
+  },
+  {
+    "key": "driveways",
+    "menu": "Driveways",
+    "group": "build",
+    "name": "Driveways",
+    "serviceType": "Driveways",
+    "areaServed": "counties",
+    "title": "Paver & Asphalt Driveways in NJ | Eurostyle Landscape",
+    "description": "Paver and asphalt driveways, driveway extensions, Belgian block aprons and borders, and asphalt repair for homes and properties in Middlesex, Monmouth and Union County, NJ."
   },
   {
     "key": "retaining-walls",
@@ -25,7 +45,7 @@
     "name": "Retaining walls",
     "serviceType": "Retaining walls",
     "areaServed": "counties",
-    "title": "Retaining Walls & Seat Walls | Eurostyle Landscape",
+    "title": "Retaining Wall Contractor in NJ | Eurostyle Landscape",
     "description": "Retaining wall installation, seat walls, planter walls, wall demolition and wall lighting for homes in Middlesex, Monmouth and Union County, NJ. Free on-site consultation."
   },
   {
@@ -35,8 +55,8 @@
     "name": "Masonry",
     "serviceType": "Masonry",
     "areaServed": "counties",
-    "title": "Masonry, Stone Veneer & Stucco | Eurostyle Landscape",
-    "description": "Brick, block and stone masonry: stoops, steps, pillars and columns, stone veneer, stucco and chimney repair for homes in Middlesex, Monmouth and Union County, NJ."
+    "title": "Masonry & Concrete Contractor NJ | Eurostyle Landscape",
+    "description": "Masonry and concrete in NJ: brick, block and stone stoops, steps and pillars, concrete patios, walkways, pads and steps, stone veneer, stucco and chimney repair."
   },
   {
     "key": "decks",
@@ -45,7 +65,7 @@
     "name": "Decks",
     "serviceType": "Decks",
     "areaServed": "counties",
-    "title": "Deck Builder in Middlesex & Monmouth County, NJ | Eurostyle Landscape",
+    "title": "Deck Builder in Central NJ | Eurostyle Landscape",
     "description": "Deck builder for homes in Middlesex, Monmouth and Union County, NJ: new decks, decks with paver patios, docks, railings and old deck removal. Free on-site consultation."
   },
   {
@@ -55,7 +75,7 @@
     "name": "Outdoor kitchens",
     "serviceType": "Outdoor kitchens",
     "areaServed": "counties",
-    "title": "Outdoor Kitchens & Built-In Grill Stations | Eurostyle Landscape",
+    "title": "Outdoor Kitchens & Pergolas in NJ | Eurostyle Landscape",
     "description": "Outdoor kitchen and built-in grill station installation, with the paver patio, stone veneer, pergola and lighting around it, in Middlesex, Monmouth and Union County, NJ."
   },
   {
@@ -94,7 +114,7 @@
     "name": "Landscape maintenance",
     "serviceType": "Landscape maintenance",
     "title": "Lawn Care & Maintenance in NJ | Eurostyle Landscape",
-    "description": "Mowing and edging, fertilization, aeration, shrub and hedge trimming, mulching and seasonal cleanups for homes and commercial properties. One local team."
+    "description": "Mowing and edging, shrub and hedge trimming, mulching and seasonal cleanups for homes and commercial properties. One local team."
   },
   {
     "key": "cleanups",

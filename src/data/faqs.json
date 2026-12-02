@@ -6,7 +6,7 @@
     },
     {
       "q": "What services do you offer?",
-      "a": "Construction and landscape construction (landscape design, retaining walls, pavers, steps, concrete, asphalt, masonry, outdoor kitchens, decks, pergolas, ponds and more), landscape maintenance (lawn mowing, bush and tree trimming, seasonal cleanups, mulch and weeding), cleanups and property refresh, snow removal, fencing, planting and landscape install, commercial property services, landscape lighting and drainage."
+      "a": "Construction and landscape construction (landscape design, retaining walls, pavers, driveways, steps, concrete, asphalt, masonry, outdoor kitchens, decks, pergolas, ponds and more), landscape maintenance (lawn mowing, bush and tree trimming, seasonal cleanups, mulch and weeding), cleanups and property refresh, snow removal, fencing, planting and landscape install, commercial property services, landscape lighting and drainage."
     },
     {
       "q": "Do you work with commercial properties?",
@@ -37,7 +37,7 @@
     },
     {
       "q": "What landscaping services do you offer in Colonia?",
-      "a": "Construction and landscape construction (landscape design, retaining walls, concrete, asphalt, Belgian block, concrete curbing, hardscape, rock and boulder installation, steps, paver installation and sealing, planting, dry creeks, outdoor kitchens, decks, pergolas, stone veneer, stucco, masonry, ponds and water features), landscape maintenance (lawn maintenance and mowing, bush and tree trimming, leaf, fall and spring cleanups, mulch installation and weeding), cleanups (property, leaf and landscape cleanups), property refresh, snow removal (plowing, shoveling, salting and seasonal contracts), fencing, planting, new lawn installation, landscape installation, landscape lighting (retaining wall, step and paver lighting) and drainage (French drains, dry wells, drainage installation, sump pumps and dry creeks). We work on homes and commercial properties."
+      "a": "Construction and landscape construction (landscape design, retaining walls, driveways, concrete, asphalt, Belgian block, concrete curbing, hardscape, rock and boulder installation, steps, paver installation and sealing, planting, dry creeks, outdoor kitchens, decks, pergolas, stone veneer, stucco, masonry, ponds and water features), landscape maintenance (lawn maintenance and mowing, bush and tree trimming, leaf, fall and spring cleanups, mulch installation and weeding), cleanups (property, leaf and landscape cleanups), property refresh, snow removal (plowing, shoveling, salting and seasonal contracts), fencing, planting, new lawn installation, landscape installation, landscape lighting (retaining wall, step and paver lighting) and drainage (French drains, dry wells, drainage installation, sump pumps and dry creeks). We work on homes and commercial properties."
     },
     {
       "q": "Do you offer a discount for new clients?",
@@ -72,7 +72,7 @@
     },
     {
       "q": "What landscaping services do you offer in East Brunswick?",
-      "a": "Patios and pavers, retaining walls, masonry, decks, outdoor kitchens, landscape lighting, drainage, fencing, landscape maintenance, cleanups, snow removal and planting, for homes and commercial properties. See all services."
+      "a": "Landscape design, patios and pavers, driveways, retaining walls, masonry and concrete, decks, outdoor kitchens and pergolas, landscape lighting, drainage, fencing, landscape maintenance, cleanups, snow removal and planting, for homes and commercial properties. See all services."
     },
     {
       "q": "Do you offer a discount for new clients?",
@@ -90,8 +90,16 @@
       "a": "Yes. Edison borders Sayreville, and we already work in the township, including mulch, planting, tree removal and snow removal jobs."
     },
     {
+      "q": "What work have you done in Edison?",
+      "a": "Mulch installation, planting and stump removal, landscape design with landscape rock, bush and tree removal, and snow removal. This page shows those jobs, plus recent work in nearby Highland Park, Piscataway, Plainfield and Avenel."
+    },
+    {
+      "q": "Do you do snow removal in Edison?",
+      "a": "Yes. We plow, shovel and salt, and this page shows one of our snow removal jobs in Edison. See our snow removal services."
+    },
+    {
       "q": "What landscaping services do you offer in Edison?",
-      "a": "Construction and landscape construction (landscape design, retaining walls, concrete, asphalt, Belgian block, concrete curbing, hardscape, rock and boulder installation, steps, paver installation and sealing, planting, dry creeks, outdoor kitchens, decks, pergolas, stone veneer, stucco, masonry, ponds and water features), landscape maintenance (lawn maintenance and mowing, bush and tree trimming, leaf, fall and spring cleanups, mulch installation and weeding), cleanups (property, leaf and landscape cleanups), property refresh, snow removal (plowing, shoveling, salting and seasonal contracts), fencing, planting, new lawn installation, landscape installation, landscape lighting (retaining wall, step and paver lighting) and drainage (French drains, dry wells, drainage installation, sump pumps and dry creeks). We work on homes and commercial properties."
+      "a": "Landscape design, patios and pavers, driveways, retaining walls, masonry and concrete, decks, outdoor kitchens and pergolas, landscape lighting, drainage, fencing, landscape maintenance, cleanups, snow removal and planting, for homes and commercial properties. See all services."
     },
     {
       "q": "Do you offer a discount for new clients?",
@@ -101,14 +109,6 @@
     {
       "q": "Is the consultation really free?",
       "a": "Yes. We visit your property, talk through what you want and follow up with a detailed written quote. There's no charge and no obligation."
-    },
-    {
-      "q": "Are you licensed and insured?",
-      "a": "Yes, Eurostyle Landscape is licensed (NJ HIC #13VH14095400) and insured."
-    },
-    {
-      "q": "How do I get a quote?",
-      "a": "Send the form on this page or call (732) 803-9646. We'll call you back to book your free on-site consultation."
     }
   ],
   "freehold": [
@@ -126,7 +126,7 @@
     },
     {
       "q": "What landscaping services do you offer in Freehold?",
-      "a": "Patios and pavers, retaining walls, masonry, decks, outdoor kitchens, landscape lighting, drainage, fencing, landscape maintenance, cleanups, snow removal and planting, for homes and commercial properties. See all services."
+      "a": "Landscape design, patios and pavers, driveways, retaining walls, masonry and concrete, decks, outdoor kitchens and pergolas, landscape lighting, drainage, fencing, landscape maintenance, cleanups, snow removal and planting, for homes and commercial properties. See all services."
     },
     {
       "q": "Do you offer a discount for new clients?",
@@ -153,7 +153,7 @@
     },
     {
       "q": "What landscaping services do you offer in Manalapan?",
-      "a": "Patios and pavers, retaining walls, masonry, decks, outdoor kitchens, landscape lighting, drainage, fencing, landscape maintenance, cleanups, snow removal and planting, for homes and commercial properties. See all services."
+      "a": "Landscape design, patios and pavers, driveways, retaining walls, masonry and concrete, decks, outdoor kitchens and pergolas, landscape lighting, drainage, fencing, landscape maintenance, cleanups, snow removal and planting, for homes and commercial properties. See all services."
     },
     {
       "q": "Do you offer a discount for new clients?",
@@ -180,7 +180,7 @@
     },
     {
       "q": "What landscaping services do you offer in Marlboro?",
-      "a": "Patios and pavers, retaining walls, masonry, decks, outdoor kitchens, landscape lighting, drainage, fencing, landscape maintenance, cleanups, snow removal and planting, for homes and commercial properties. See all services."
+      "a": "Landscape design, patios and pavers, driveways, retaining walls, masonry and concrete, decks, outdoor kitchens and pergolas, landscape lighting, drainage, fencing, landscape maintenance, cleanups, snow removal and planting, for homes and commercial properties. See all services."
     },
     {
       "q": "Do you offer a discount for new clients?",
@@ -199,7 +199,7 @@
     },
     {
       "q": "What landscaping services do you offer in Matawan?",
-      "a": "Construction and landscape construction (landscape design, retaining walls, concrete, asphalt, Belgian block, concrete curbing, hardscape, rock and boulder installation, steps, paver installation and sealing, planting, dry creeks, outdoor kitchens, decks, pergolas, stone veneer, stucco, masonry, ponds and water features), landscape maintenance (lawn maintenance and mowing, bush and tree trimming, leaf, fall and spring cleanups, mulch installation and weeding), cleanups (property, leaf and landscape cleanups), property refresh, snow removal (plowing, shoveling, salting and seasonal contracts), fencing, planting, new lawn installation, landscape installation, landscape lighting (retaining wall, step and paver lighting) and drainage (French drains, dry wells, drainage installation, sump pumps and dry creeks). We work on homes and commercial properties."
+      "a": "Construction and landscape construction (landscape design, retaining walls, driveways, concrete, asphalt, Belgian block, concrete curbing, hardscape, rock and boulder installation, steps, paver installation and sealing, planting, dry creeks, outdoor kitchens, decks, pergolas, stone veneer, stucco, masonry, ponds and water features), landscape maintenance (lawn maintenance and mowing, bush and tree trimming, leaf, fall and spring cleanups, mulch installation and weeding), cleanups (property, leaf and landscape cleanups), property refresh, snow removal (plowing, shoveling, salting and seasonal contracts), fencing, planting, new lawn installation, landscape installation, landscape lighting (retaining wall, step and paver lighting) and drainage (French drains, dry wells, drainage installation, sump pumps and dry creeks). We work on homes and commercial properties."
     },
     {
       "q": "Do you offer a discount for new clients?",
@@ -226,7 +226,7 @@
     },
     {
       "q": "What landscaping services do you offer in Metuchen?",
-      "a": "Construction and landscape construction (landscape design, retaining walls, concrete, asphalt, Belgian block, concrete curbing, hardscape, rock and boulder installation, steps, paver installation and sealing, planting, dry creeks, outdoor kitchens, decks, pergolas, stone veneer, stucco, masonry, ponds and water features), landscape maintenance (lawn maintenance and mowing, bush and tree trimming, leaf, fall and spring cleanups, mulch installation and weeding), cleanups (property, leaf and landscape cleanups), property refresh, snow removal (plowing, shoveling, salting and seasonal contracts), fencing, planting, new lawn installation, landscape installation, landscape lighting (retaining wall, step and paver lighting) and drainage (French drains, dry wells, drainage installation, sump pumps and dry creeks). We work on homes and commercial properties."
+      "a": "Construction and landscape construction (landscape design, retaining walls, driveways, concrete, asphalt, Belgian block, concrete curbing, hardscape, rock and boulder installation, steps, paver installation and sealing, planting, dry creeks, outdoor kitchens, decks, pergolas, stone veneer, stucco, masonry, ponds and water features), landscape maintenance (lawn maintenance and mowing, bush and tree trimming, leaf, fall and spring cleanups, mulch installation and weeding), cleanups (property, leaf and landscape cleanups), property refresh, snow removal (plowing, shoveling, salting and seasonal contracts), fencing, planting, new lawn installation, landscape installation, landscape lighting (retaining wall, step and paver lighting) and drainage (French drains, dry wells, drainage installation, sump pumps and dry creeks). We work on homes and commercial properties."
     },
     {
       "q": "Do you offer a discount for new clients?",
@@ -261,7 +261,7 @@
     },
     {
       "q": "What landscaping services do you offer in Monroe?",
-      "a": "Patios and pavers, retaining walls, masonry, decks, outdoor kitchens, landscape lighting, drainage, fencing, landscape maintenance, cleanups, snow removal and planting, for homes and commercial properties. See all services."
+      "a": "Landscape design, patios and pavers, driveways, retaining walls, masonry and concrete, decks, outdoor kitchens and pergolas, landscape lighting, drainage, fencing, landscape maintenance, cleanups, snow removal and planting, for homes and commercial properties. See all services."
     },
     {
       "q": "Do you offer a discount for new clients?",
@@ -280,7 +280,7 @@
     },
     {
       "q": "What landscaping services do you offer in New Brunswick?",
-      "a": "Construction and landscape construction (landscape design, retaining walls, concrete, asphalt, Belgian block, concrete curbing, hardscape, rock and boulder installation, steps, paver installation and sealing, planting, dry creeks, outdoor kitchens, decks, pergolas, stone veneer, stucco, masonry, ponds and water features), landscape maintenance (lawn maintenance and mowing, bush and tree trimming, leaf, fall and spring cleanups, mulch installation and weeding), cleanups (property, leaf and landscape cleanups), property refresh, snow removal (plowing, shoveling, salting and seasonal contracts), fencing, planting, new lawn installation, landscape installation, landscape lighting (retaining wall, step and paver lighting) and drainage (French drains, dry wells, drainage installation, sump pumps and dry creeks). We work on homes and commercial properties."
+      "a": "Construction and landscape construction (landscape design, retaining walls, driveways, concrete, asphalt, Belgian block, concrete curbing, hardscape, rock and boulder installation, steps, paver installation and sealing, planting, dry creeks, outdoor kitchens, decks, pergolas, stone veneer, stucco, masonry, ponds and water features), landscape maintenance (lawn maintenance and mowing, bush and tree trimming, leaf, fall and spring cleanups, mulch installation and weeding), cleanups (property, leaf and landscape cleanups), property refresh, snow removal (plowing, shoveling, salting and seasonal contracts), fencing, planting, new lawn installation, landscape installation, landscape lighting (retaining wall, step and paver lighting) and drainage (French drains, dry wells, drainage installation, sump pumps and dry creeks). We work on homes and commercial properties."
     },
     {
       "q": "Do you offer a discount for new clients?",
@@ -306,8 +306,16 @@
       "a": "Yes, including Laurence Harbor, Madison Park, Brownville, Browntown and Cheesequake."
     },
     {
+      "q": "What work have you done in Old Bridge?",
+      "a": "Commercial property maintenance, a retaining wall, bush removal and sod installation. This page shows those jobs, plus recent work in nearby Sayreville, East Brunswick, Matawan and Marlboro."
+    },
+    {
+      "q": "Do you build retaining walls in Old Bridge?",
+      "a": "Yes. This page shows a retaining wall we installed in Old Bridge. See our retaining wall services."
+    },
+    {
       "q": "What landscaping services do you offer in Old Bridge?",
-      "a": "Construction and landscape construction (landscape design, retaining walls, concrete, asphalt, Belgian block, concrete curbing, hardscape, rock and boulder installation, steps, paver installation and sealing, planting, dry creeks, outdoor kitchens, decks, pergolas, stone veneer, stucco, masonry, ponds and water features), landscape maintenance (lawn maintenance and mowing, bush and tree trimming, leaf, fall and spring cleanups, mulch installation and weeding), cleanups (property, leaf and landscape cleanups), property refresh, snow removal (plowing, shoveling, salting and seasonal contracts), fencing, planting, new lawn installation, landscape installation, landscape lighting (retaining wall, step and paver lighting) and drainage (French drains, dry wells, drainage installation, sump pumps and dry creeks). We work on homes and commercial properties."
+      "a": "Landscape design, patios and pavers, driveways, retaining walls, masonry and concrete, decks, outdoor kitchens and pergolas, landscape lighting, drainage, fencing, landscape maintenance, cleanups, snow removal and planting, for homes and commercial properties. See all services."
     },
     {
       "q": "Do you offer a discount for new clients?",
@@ -317,14 +325,6 @@
     {
       "q": "Is the consultation really free?",
       "a": "Yes. We visit your property, talk through what you want and follow up with a detailed written quote. There's no charge and no obligation."
-    },
-    {
-      "q": "Are you licensed and insured?",
-      "a": "Yes, Eurostyle Landscape is licensed (NJ HIC #13VH14095400) and insured."
-    },
-    {
-      "q": "How do I get a quote?",
-      "a": "Send the form on this page or call (732) 803-9646. We'll call you back to book your free on-site consultation."
     }
   ],
   "perth-amboy": [
@@ -333,8 +333,20 @@
       "a": "Yes. Perth Amboy is just across the Raritan River from our Sayreville base, and we work across the whole city."
     },
     {
+      "q": "Have you worked near Perth Amboy?",
+      "a": "Yes. Recent jobs nearby include a paver walkway and masonry stoop in Sewaren, a paver patio in South Amboy, a paver walkway and a retaining wall in Sayreville, a paver patio in Avenel and a paver walkway with lighting in Carteret. You can see them on this page."
+    },
+    {
+      "q": "Do you do landscape design in Perth Amboy?",
+      "a": "Yes. We plan the whole yard and you see the finished design in 3D before any work starts. See our landscape design page."
+    },
+    {
+      "q": "Do you install pavers in Perth Amboy?",
+      "a": "Yes. We install paver patios, walkways and steps. See our pavers and patios page."
+    },
+    {
       "q": "What landscaping services do you offer in Perth Amboy?",
-      "a": "Construction and landscape construction (landscape design, retaining walls, concrete, asphalt, Belgian block, concrete curbing, hardscape, rock and boulder installation, steps, paver installation and sealing, planting, dry creeks, outdoor kitchens, decks, pergolas, stone veneer, stucco, masonry, ponds and water features), landscape maintenance (lawn maintenance and mowing, bush and tree trimming, leaf, fall and spring cleanups, mulch installation and weeding), cleanups (property, leaf and landscape cleanups), property refresh, snow removal (plowing, shoveling, salting and seasonal contracts), fencing, planting, new lawn installation, landscape installation, landscape lighting (retaining wall, step and paver lighting) and drainage (French drains, dry wells, drainage installation, sump pumps and dry creeks). We work on homes and commercial properties."
+      "a": "Landscape design, patios and pavers, driveways, retaining walls, masonry and concrete, decks, outdoor kitchens and pergolas, landscape lighting, drainage, fencing, landscape maintenance, cleanups, snow removal and planting, for homes and commercial properties. See all services."
     },
     {
       "q": "Do you offer a discount for new clients?",
@@ -344,14 +356,6 @@
     {
       "q": "Is the consultation really free?",
       "a": "Yes. We visit your property, talk through what you want and follow up with a detailed written quote. There's no charge and no obligation."
-    },
-    {
-      "q": "Are you licensed and insured?",
-      "a": "Yes, Eurostyle Landscape is licensed (NJ HIC #13VH14095400) and insured."
-    },
-    {
-      "q": "How do I get a quote?",
-      "a": "Send the form on this page or call (732) 803-9646. We'll call you back to book your free on-site consultation."
     }
   ],
   "rahway": [
@@ -361,7 +365,7 @@
     },
     {
       "q": "What landscaping services do you offer in Rahway?",
-      "a": "Construction and landscape construction (landscape design, retaining walls, concrete, asphalt, Belgian block, concrete curbing, hardscape, rock and boulder installation, steps, paver installation and sealing, planting, dry creeks, outdoor kitchens, decks, pergolas, stone veneer, stucco, masonry, ponds and water features), landscape maintenance (lawn maintenance and mowing, bush and tree trimming, leaf, fall and spring cleanups, mulch installation and weeding), cleanups (property, leaf and landscape cleanups), property refresh, snow removal (plowing, shoveling, salting and seasonal contracts), fencing, planting, new lawn installation, landscape installation, landscape lighting (retaining wall, step and paver lighting) and drainage (French drains, dry wells, drainage installation, sump pumps and dry creeks). We work on homes and commercial properties."
+      "a": "Construction and landscape construction (landscape design, retaining walls, driveways, concrete, asphalt, Belgian block, concrete curbing, hardscape, rock and boulder installation, steps, paver installation and sealing, planting, dry creeks, outdoor kitchens, decks, pergolas, stone veneer, stucco, masonry, ponds and water features), landscape maintenance (lawn maintenance and mowing, bush and tree trimming, leaf, fall and spring cleanups, mulch installation and weeding), cleanups (property, leaf and landscape cleanups), property refresh, snow removal (plowing, shoveling, salting and seasonal contracts), fencing, planting, new lawn installation, landscape installation, landscape lighting (retaining wall, step and paver lighting) and drainage (French drains, dry wells, drainage installation, sump pumps and dry creeks). We work on homes and commercial properties."
     },
     {
       "q": "Do you offer a discount for new clients?",
@@ -387,8 +391,16 @@
       "a": "Yes. We're based in Sayreville and work across the whole borough, including Parlin, Morgan, Melrose and Sayre Woods."
     },
     {
+      "q": "What work have you done in Sayreville?",
+      "a": "Paver walkways, a paver driveway with a Belgian block apron, retaining walls, landscape rock and Belgian block edging, topsoil top dressing, a vinyl picket fence, wood columns, bush trimming and mulch, chimney repair, a French drain and an on-the-water dock and deck. This page shows those jobs."
+    },
+    {
+      "q": "Do you install pavers in Sayreville?",
+      "a": "Yes. We install paver patios, walkways and driveways, with Belgian block aprons and edging and paver lighting. See our pavers and patios and driveways pages."
+    },
+    {
       "q": "What landscaping services do you offer in Sayreville?",
-      "a": "Construction and landscape construction (landscape design, retaining walls, concrete, asphalt, Belgian block, concrete curbing, hardscape, rock and boulder installation, steps, paver installation and sealing, planting, dry creeks, outdoor kitchens, decks, pergolas, stone veneer, stucco, masonry, ponds and water features), landscape maintenance (lawn maintenance and mowing, bush and tree trimming, leaf, fall and spring cleanups, mulch installation and weeding), cleanups (property, leaf and landscape cleanups), property refresh, snow removal (plowing, shoveling, salting and seasonal contracts), fencing, planting, new lawn installation, landscape installation, landscape lighting (retaining wall, step and paver lighting) and drainage (French drains, dry wells, drainage installation, sump pumps and dry creeks). We work on homes and commercial properties."
+      "a": "Landscape design, patios and pavers, driveways, retaining walls, masonry and concrete, decks, outdoor kitchens and pergolas, landscape lighting, drainage, fencing, landscape maintenance, cleanups, snow removal and planting, for homes and commercial properties. See all services."
     },
     {
       "q": "Do you offer a discount for new clients?",
@@ -398,14 +410,6 @@
     {
       "q": "Is the consultation really free?",
       "a": "Yes. We visit your property, talk through what you want and follow up with a detailed written quote. There's no charge and no obligation."
-    },
-    {
-      "q": "Are you licensed and insured?",
-      "a": "Yes, Eurostyle Landscape is licensed (NJ HIC #13VH14095400) and insured."
-    },
-    {
-      "q": "How do I get a quote?",
-      "a": "Send the form on this page or call (732) 803-9646. We'll call you back to book your free on-site consultation."
     }
   ],
   "sewaren": [
@@ -415,7 +419,7 @@
     },
     {
       "q": "What landscaping services do you offer in Sewaren?",
-      "a": "Construction and landscape construction (landscape design, retaining walls, concrete, asphalt, Belgian block, concrete curbing, hardscape, rock and boulder installation, steps, paver installation and sealing, planting, dry creeks, outdoor kitchens, decks, pergolas, stone veneer, stucco, masonry, ponds and water features), landscape maintenance (lawn maintenance and mowing, bush and tree trimming, leaf, fall and spring cleanups, mulch installation and weeding), cleanups (property, leaf and landscape cleanups), property refresh, snow removal (plowing, shoveling, salting and seasonal contracts), fencing, planting, new lawn installation, landscape installation, landscape lighting (retaining wall, step and paver lighting) and drainage (French drains, dry wells, drainage installation, sump pumps and dry creeks). We work on homes and commercial properties."
+      "a": "Construction and landscape construction (landscape design, retaining walls, driveways, concrete, asphalt, Belgian block, concrete curbing, hardscape, rock and boulder installation, steps, paver installation and sealing, planting, dry creeks, outdoor kitchens, decks, pergolas, stone veneer, stucco, masonry, ponds and water features), landscape maintenance (lawn maintenance and mowing, bush and tree trimming, leaf, fall and spring cleanups, mulch installation and weeding), cleanups (property, leaf and landscape cleanups), property refresh, snow removal (plowing, shoveling, salting and seasonal contracts), fencing, planting, new lawn installation, landscape installation, landscape lighting (retaining wall, step and paver lighting) and drainage (French drains, dry wells, drainage installation, sump pumps and dry creeks). We work on homes and commercial properties."
     },
     {
       "q": "Do you offer a discount for new clients?",
@@ -442,7 +446,7 @@
     },
     {
       "q": "What landscaping services do you offer in South Amboy?",
-      "a": "Construction and landscape construction (landscape design, retaining walls, concrete, asphalt, Belgian block, concrete curbing, hardscape, rock and boulder installation, steps, paver installation and sealing, planting, dry creeks, outdoor kitchens, decks, pergolas, stone veneer, stucco, masonry, ponds and water features), landscape maintenance (lawn maintenance and mowing, bush and tree trimming, leaf, fall and spring cleanups, mulch installation and weeding), cleanups (property, leaf and landscape cleanups), property refresh, snow removal (plowing, shoveling, salting and seasonal contracts), fencing, planting, new lawn installation, landscape installation, landscape lighting (retaining wall, step and paver lighting) and drainage (French drains, dry wells, drainage installation, sump pumps and dry creeks). We work on homes and commercial properties."
+      "a": "Construction and landscape construction (landscape design, retaining walls, driveways, concrete, asphalt, Belgian block, concrete curbing, hardscape, rock and boulder installation, steps, paver installation and sealing, planting, dry creeks, outdoor kitchens, decks, pergolas, stone veneer, stucco, masonry, ponds and water features), landscape maintenance (lawn maintenance and mowing, bush and tree trimming, leaf, fall and spring cleanups, mulch installation and weeding), cleanups (property, leaf and landscape cleanups), property refresh, snow removal (plowing, shoveling, salting and seasonal contracts), fencing, planting, new lawn installation, landscape installation, landscape lighting (retaining wall, step and paver lighting) and drainage (French drains, dry wells, drainage installation, sump pumps and dry creeks). We work on homes and commercial properties."
     },
     {
       "q": "Do you offer a discount for new clients?",
@@ -469,7 +473,7 @@
     },
     {
       "q": "What landscaping services do you offer in South River?",
-      "a": "Construction and landscape construction (landscape design, retaining walls, concrete, asphalt, Belgian block, concrete curbing, hardscape, rock and boulder installation, steps, paver installation and sealing, planting, dry creeks, outdoor kitchens, decks, pergolas, stone veneer, stucco, masonry, ponds and water features), landscape maintenance (lawn maintenance and mowing, bush and tree trimming, leaf, fall and spring cleanups, mulch installation and weeding), cleanups (property, leaf and landscape cleanups), property refresh, snow removal (plowing, shoveling, salting and seasonal contracts), fencing, planting, new lawn installation, landscape installation, landscape lighting (retaining wall, step and paver lighting) and drainage (French drains, dry wells, drainage installation, sump pumps and dry creeks). We work on homes and commercial properties."
+      "a": "Construction and landscape construction (landscape design, retaining walls, driveways, concrete, asphalt, Belgian block, concrete curbing, hardscape, rock and boulder installation, steps, paver installation and sealing, planting, dry creeks, outdoor kitchens, decks, pergolas, stone veneer, stucco, masonry, ponds and water features), landscape maintenance (lawn maintenance and mowing, bush and tree trimming, leaf, fall and spring cleanups, mulch installation and weeding), cleanups (property, leaf and landscape cleanups), property refresh, snow removal (plowing, shoveling, salting and seasonal contracts), fencing, planting, new lawn installation, landscape installation, landscape lighting (retaining wall, step and paver lighting) and drainage (French drains, dry wells, drainage installation, sump pumps and dry creeks). We work on homes and commercial properties."
     },
     {
       "q": "Do you offer a discount for new clients?",
@@ -496,7 +500,7 @@
     },
     {
       "q": "What landscaping services do you offer in Spotswood?",
-      "a": "Construction and landscape construction (landscape design, retaining walls, concrete, asphalt, Belgian block, concrete curbing, hardscape, rock and boulder installation, steps, paver installation and sealing, planting, dry creeks, outdoor kitchens, decks, pergolas, stone veneer, stucco, masonry, ponds and water features), landscape maintenance (lawn maintenance and mowing, bush and tree trimming, leaf, fall and spring cleanups, mulch installation and weeding), cleanups (property, leaf and landscape cleanups), property refresh, snow removal (plowing, shoveling, salting and seasonal contracts), fencing, planting, new lawn installation, landscape installation, landscape lighting (retaining wall, step and paver lighting) and drainage (French drains, dry wells, drainage installation, sump pumps and dry creeks). We work on homes and commercial properties."
+      "a": "Construction and landscape construction (landscape design, retaining walls, driveways, concrete, asphalt, Belgian block, concrete curbing, hardscape, rock and boulder installation, steps, paver installation and sealing, planting, dry creeks, outdoor kitchens, decks, pergolas, stone veneer, stucco, masonry, ponds and water features), landscape maintenance (lawn maintenance and mowing, bush and tree trimming, leaf, fall and spring cleanups, mulch installation and weeding), cleanups (property, leaf and landscape cleanups), property refresh, snow removal (plowing, shoveling, salting and seasonal contracts), fencing, planting, new lawn installation, landscape installation, landscape lighting (retaining wall, step and paver lighting) and drainage (French drains, dry wells, drainage installation, sump pumps and dry creeks). We work on homes and commercial properties."
     },
     {
       "q": "Do you offer a discount for new clients?",
@@ -522,8 +526,16 @@
       "a": "All of them, including Woodbridge proper, Avenel, Colonia, Fords, Hopelawn, Iselin, Keasbey, Port Reading and Sewaren."
     },
     {
+      "q": "What work have you done in Woodbridge?",
+      "a": "In Avenel, a paver patio with a seating wall and block columns, a driveway extension and a retaining wall and paver job. In Colonia, mulch installation and planting. In Sewaren, a landscape design and a paver walkway with a masonry stoop. This page shows those jobs, plus recent work in nearby Carteret, Edison, Linden and Sayreville."
+    },
+    {
+      "q": "Do you build paver patios and driveways in Woodbridge?",
+      "a": "Yes. This page shows a paver patio and a driveway extension we built in Avenel. See our pavers and patios and driveways pages."
+    },
+    {
       "q": "What landscaping services do you offer in Woodbridge?",
-      "a": "Construction and landscape construction (landscape design, retaining walls, concrete, asphalt, Belgian block, concrete curbing, hardscape, rock and boulder installation, steps, paver installation and sealing, planting, dry creeks, outdoor kitchens, decks, pergolas, stone veneer, stucco, masonry, ponds and water features), landscape maintenance (lawn maintenance and mowing, bush and tree trimming, leaf, fall and spring cleanups, mulch installation and weeding), cleanups (property, leaf and landscape cleanups), property refresh, snow removal (plowing, shoveling, salting and seasonal contracts), fencing, planting, new lawn installation, landscape installation, landscape lighting (retaining wall, step and paver lighting) and drainage (French drains, dry wells, drainage installation, sump pumps and dry creeks). We work on homes and commercial properties."
+      "a": "Landscape design, patios and pavers, driveways, retaining walls, masonry and concrete, decks, outdoor kitchens and pergolas, landscape lighting, drainage, fencing, landscape maintenance, cleanups, snow removal and planting, for homes and commercial properties. See all services."
     },
     {
       "q": "Do you offer a discount for new clients?",
@@ -533,14 +545,6 @@
     {
       "q": "Is the consultation really free?",
       "a": "Yes. We visit your property, talk through what you want and follow up with a detailed written quote. There's no charge and no obligation."
-    },
-    {
-      "q": "Are you licensed and insured?",
-      "a": "Yes, Eurostyle Landscape is licensed (NJ HIC #13VH14095400) and insured."
-    },
-    {
-      "q": "How do I get a quote?",
-      "a": "Send the form on this page or call (732) 803-9646. We'll call you back to book your free on-site consultation."
     }
   ],
   "cleanups": [
@@ -576,6 +580,10 @@
       "a": "Snow removal, cleanups, landscape maintenance, small construction (masonry, carpentry, concrete and pavers, retaining walls, asphalt repair, fencing) and landscape install and upgrades."
     },
     {
+      "q": "What kinds of commercial properties do you work on?",
+      "a": "Commercial buildings, commercial plazas and churches, for property owners and property managers."
+    },
+    {
       "q": "Can you handle snow removal and grounds care together?",
       "a": "Yes. One team covers snow removal in winter and landscape maintenance, cleanups and small construction the rest of the year, with one call and one invoice."
     },
@@ -607,7 +615,7 @@
     },
     {
       "q": "What construction services do you offer?",
-      "a": "Landscape design, retaining walls, concrete, asphalt, Belgian block, concrete curbing, hardscape, rock and boulder installation, step installation, paver installation and sealing, planting, dry creek installation, outdoor kitchens, pergolas, stone veneer, stucco, masonry work, ponds and water features."
+      "a": "Landscape design, retaining walls, driveways, concrete, asphalt, Belgian block, concrete curbing, hardscape, rock and boulder installation, step installation, paver installation and sealing, planting, dry creek installation, outdoor kitchens, pergolas, stone veneer, stucco, masonry work, ponds and water features."
     },
     {
       "q": "Do you work on commercial properties?",
@@ -648,6 +656,10 @@
     {
       "q": "Do you install gates as well as fences?",
       "a": "Yes. We install fences and gates together so they match."
+    },
+    {
+      "q": "Do I need a permit for a fence in NJ?",
+      "a": "Usually, yes. Most NJ towns have rules on fence height and where a fence can go, and many ask for a zoning permit before it is installed. Check with your town’s zoning or building office, and we can talk it through at the free visit."
     },
     {
       "q": "Can you add stone pillars to a fence or gate?",
@@ -726,6 +738,10 @@
     {
       "q": "Do you install new lawns?",
       "a": "Yes. New lawn installation is part of our landscape install work."
+    },
+    {
+      "q": "Do you install sod?",
+      "a": "Yes. We install sod on its own or as part of a new lawn or full landscape install, with the ground graded and prepared first."
     },
     {
       "q": "What are entrance and curb appeal upgrades?",
@@ -857,6 +873,10 @@
   ],
   "masonry": [
     {
+      "q": "Do you do concrete work too?",
+      "a": "Yes. We pour concrete patios, walkways, pads and steps, and install concrete curbing."
+    },
+    {
       "q": "What masonry work do you do?",
       "a": "Brick, block and stone work, including stoops and steps, pillars and columns and walls, plus stone veneer, stucco and chimney repair and resurfacing."
     },
@@ -904,6 +924,10 @@
     }
   ],
   "outdoor-kitchens": [
+    {
+      "q": "Do you build pergolas?",
+      "a": "Yes. Pergola installation is one of our services, on its own or planned together with a patio or outdoor kitchen."
+    },
     {
       "q": "Can you build the patio around the kitchen too?",
       "a": "Yes. We plan and build the outdoor kitchen, the paver patio, seat walls, pergola and lighting together, with one local team."
@@ -977,6 +1001,58 @@
     {
       "q": "Will I see a design first?",
       "a": "For new walls we can show you a 3D design, and you get a detailed written quote before any work begins."
+    }
+  ],
+  "driveways": [
+    {
+      "q": "What driveway work do you do?",
+      "a": "Paver driveways, asphalt driveways, driveway extensions, Belgian block aprons and borders, asphalt repair and patching, and driveway lighting."
+    },
+    {
+      "q": "Should I choose pavers or asphalt?",
+      "a": "It depends on the look you want and your budget. We walk your property with you, talk through both and give you a detailed written quote."
+    },
+    {
+      "q": "Can you widen my existing driveway?",
+      "a": "Yes. We extend driveways and finish the new edge to match, for example with Belgian block."
+    },
+    {
+      "q": "Is the consultation really free?",
+      "a": "Yes. We visit your property, talk through what you need and follow up with a detailed written quote. There's no charge and no obligation."
+    },
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Yes, Eurostyle Landscape is licensed (NJ HIC #13VH14095400) and insured."
+    },
+    {
+      "q": "Which areas do you serve?",
+      "a": "We're based in Sayreville and work in towns across Middlesex, Monmouth and Union counties, including Old Bridge, East Brunswick, Woodbridge, Marlboro and Freehold."
+    }
+  ],
+  "landscape-design": [
+    {
+      "q": "What does landscape design include?",
+      "a": "We plan the whole yard: patios and walkways, walls and steps, planting, lighting and drainage, and show it to you in a 3D design with a detailed written quote."
+    },
+    {
+      "q": "Will I see the design before you build?",
+      "a": "Yes. You see a 3D design and get a detailed written quote before any work begins."
+    },
+    {
+      "q": "Do you build the design too?",
+      "a": "Yes. The same local team that designs your yard builds it."
+    },
+    {
+      "q": "Is the consultation really free?",
+      "a": "Yes. We visit your property, talk through what you need and follow up with a detailed written quote. There's no charge and no obligation."
+    },
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Yes, Eurostyle Landscape is licensed (NJ HIC #13VH14095400) and insured."
+    },
+    {
+      "q": "Which areas do you serve?",
+      "a": "We're based in Sayreville and work in towns across Middlesex, Monmouth and Union counties, including Old Bridge, East Brunswick, Woodbridge, Marlboro and Freehold."
     }
   ]
 }
