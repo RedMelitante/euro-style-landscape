@@ -55,4 +55,9 @@ export const CAMPAIGN_SERVICES = [
   'Garden bed refresh',
   'Lawn maintenance',
   'Fencing & gates',
+  // Winter cleanup update (Dec 8 2026), /lp/leaf-cleanup-quote. The older leaf options above stay for cached pages.
+  'Final cleanup before winter',
+  'Leaf & bed cleanup',
+  'Storm debris & branch cleanup',
+  'Seasonal cleanups',
 ] as const;
