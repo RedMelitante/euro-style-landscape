@@ -45,8 +45,8 @@ import { RATING, REVIEW_COUNT, REVIEWS_URL } from '../../lib/reviews';
       <div class="hero-grid">
         <div class="hero-copy">
           <OfferPill />
-          <h1><span class="ograd">Fall leaf</span><span class="cream">Cleanup</span><span class="g">Keep your yard clean this fall!</span></h1>
-          <p class="sub">Get the leaves cleared before the first snow.</p>
+          <h1><span class="ograd">Landscape</span><span class="cream">Cleanup</span><span class="g">Before winter</span></h1>
+          <p class="sub">Last leaves, beds, fallen branches and storm debris cleared and hauled away.</p>
         </div>
         <div class="form-wrap">
         <div class="form-card" id="quote" data-form-card>
@@ -54,10 +54,10 @@ import { RATING, REVIEW_COUNT, REVIEWS_URL } from '../../lib/reviews';
           
           <form action="/api/lead" method="post" data-campaign-form style="display:flex;flex-direction:column;gap:14px">
             <div>
-              <span class="hero-offer form-pill"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"></rect><path d="M16 2v4M8 2v4M3 10h18"></path></svg>Fall spots booking now</span>
+              <span class="hero-offer form-pill"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"></rect><path d="M16 2v4M8 2v4M3 10h18"></path></svg>Winter spots booking now</span>
               <p class="cond form-title">Get your free estimate</p>
               <p class="form-sub">Takes under a minute.</p>
-              <OfferFormStrip service="leaf cleanup" />
+              <OfferFormStrip service="landscape cleanup" />
             </div>
             <input type="hidden" name="source" value="fb-leaf-cleanup-landing">
             <input type="hidden" name="offer" value={offer ? NEW_CLIENT_OFFER_CODE : 'none'}>
@@ -72,10 +72,10 @@ import { RATING, REVIEW_COUNT, REVIEWS_URL } from '../../lib/reviews';
             <label class="fld"><span>Service</span>
               <select class="qf" name="service" required>
                 <option value="">Choose a service</option>
-                <option>One-time leaf cleanup</option>
-                <option>Seasonal leaf cleanups</option>
-                <option>Leaf + bed cleanup</option>
-                <option>Full fall property cleanup</option>
+                <option>Final cleanup before winter</option>
+                <option>Leaf &amp; bed cleanup</option>
+                <option>Storm debris &amp; branch cleanup</option>
+                <option>Seasonal cleanups</option>
                 <option>Not sure yet</option>
               </select>
             </label>
@@ -86,7 +86,7 @@ import { RATING, REVIEW_COUNT, REVIEWS_URL } from '../../lib/reviews';
             <p class="form-rating"><svg class="g-logo" width="18" height="18" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg><span class="stars5" role="img" aria-label="5 out of 5 stars"><svg width="15" height="15" viewBox="0 0 24 24" fill="#F4B400" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"></path></svg><svg width="15" height="15" viewBox="0 0 24 24" fill="#F4B400" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"></path></svg><svg width="15" height="15" viewBox="0 0 24 24" fill="#F4B400" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"></path></svg><svg width="15" height="15" viewBox="0 0 24 24" fill="#F4B400" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"></path></svg><svg width="15" height="15" viewBox="0 0 24 24" fill="#F4B400" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"></path></svg></span><span><b>{RATING}</b> from {REVIEW_COUNT} Google reviews</span></p>
             <button type="submit" class="submit cond"><span data-label>Get my free estimate</span> <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"></path></svg></button>
             <p class="form-error" role="alert" data-form-error hidden>Sorry, your request didn't go through. Please try again or call us on (732) 803-9646.</p>
-            <p class="fine">Free and no obligation. We'll call you to book a time to visit.{offer && <><br>*20% off applies to your first leaf cleanup. New clients only.</>}</p>
+            <p class="fine">Free and no obligation. We'll call you to book a time to visit.{offer && <><br>*20% off applies to your first landscape cleanup. New clients only.</>}</p>
           </form>
           
           
@@ -129,13 +129,14 @@ import { RATING, REVIEW_COUNT, REVIEWS_URL } from '../../lib/reviews';
         <svg class="leaf d" style="left:92%;top:80%;width:22px;height:22px;--r:-20deg;animation-delay:3s" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,1 13.6,5.5 16.5,4 16,8 20.5,6.8 19,10.5 23,12 19,13.6 20,17 15.6,15.6 13,18.2 12.6,20 11.4,20 11,18.2 8.4,15.6 4,17 5,13.6 1,12 5,10.5 3.5,6.8 8,8 7.5,4 10.4,5.5" fill="#B9BB4A"></polygon><path d="M12 19.5V23.5" stroke="#B9BB4A" stroke-width="1.4" stroke-linecap="round"></path></svg>
         <div>
           <p class="eyebrow" style="color:#B9BB4A">What's included</p>
-          <h2 style="margin-top:12px">Leaf cleanup<br><span style="color:#B9BB4A">starts here</span></h2>
+          <h2 style="margin-top:12px">Landscape cleanup<br><span style="color:#B9BB4A">starts here</span></h2>
         </div>
         <ul>
         <li><span class="ring" style="width:60px;height:60px;background:#0B3A25"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#EFF4E7" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12,1 13.6,5.5 16.5,4 16,8 20.5,6.8 19,10.5 23,12 19,13.6 20,17 15.6,15.6 13,18.2 12.6,20 11.4,20 11,18.2 8.4,15.6 4,17 5,13.6 1,12 5,10.5 3.5,6.8 8,8 7.5,4 10.4,5.5"></polygon></svg></span><span><b class="cond">Leaf blowing &amp; raking</b><span>Leaves blown and raked off the lawn, walkways and driveway.</span></span></li>
         <li><span class="ring" style="width:60px;height:60px;background:#0B3A25"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#EFF4E7" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 4h14v11H1z"></path><path d="M15 8h4l3 3v4h-7"></path><circle cx="5.5" cy="18" r="2"></circle><circle cx="18.5" cy="18" r="2"></circle></svg></span><span><b class="cond">Collection &amp; haul-away</b><span>Leaves collected and hauled away.</span></span></li>
         <li><span class="ring" style="width:60px;height:60px;background:#0B3A25"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#EFF4E7" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 20h10"></path><path d="M12 20v-8"></path><path d="M12 12c0-3.5 2.5-6 6-6 0 3.5-2.5 6-6 6z"></path><path d="M12 14c0-3-2-5-5-5 0 3 2 5 5 5z"></path></svg></span><span><b class="cond">Bed &amp; shrub clean-out</b><span>Leaves cleared out of beds and from around shrubs.</span></span></li>
         <li><span class="ring" style="width:60px;height:60px;background:#0B3A25"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#EFF4E7" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 2l4 4-4 4"></path><path d="M3 11V9a3 3 0 0 1 3-3h15"></path><path d="M7 22l-4-4 4-4"></path><path d="M21 13v2a3 3 0 0 1-3 3H3"></path></svg></span><span><b class="cond">One-time or seasonal visits</b><span>One visit, or we come back as the leaves keep falling.</span></span></li>
+        <li><span class="ring" style="width:60px;height:60px;background:#0B3A25"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#EFF4E7" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21 14 10"></path><path d="M14 10l4-7"></path><path d="M14 10l7-2"></path><path d="M8 16l-1-5"></path><path d="M8 16l5 1"></path></svg></span><span><b class="cond">Branch &amp; storm debris removal</b><span>Fallen branches and debris cleared and hauled away.</span></span></li>
           <li class="addon">Add-ons: final mow, aeration &amp; fertilization.</li>
         </ul>
         <div><a href="#quote" class="btn-gold">Get my free estimate <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"></path></svg></a></div>
@@ -144,11 +145,11 @@ import { RATING, REVIEW_COUNT, REVIEWS_URL } from '../../lib/reviews';
   </section>
 
   <NewClientOffer
-    service="leaf cleanup"
+    service="landscape cleanup"
     chips={['Leaf blowing & raking', 'Bed & shrub clean-out', 'Collection & haul-away', 'One-time or seasonal']}
     label="Claim my 20% off"
     href="#quote"
-    terms="*Valid on your first leaf cleanup with Eurostyle Landscape. New clients only."
+    terms="*Valid on your first landscape cleanup with Eurostyle Landscape. New clients only."
     script="kaushan"
   />
 
@@ -229,7 +230,7 @@ import { RATING, REVIEW_COUNT, REVIEWS_URL } from '../../lib/reviews';
         </details>
         <details class="faq">
           <summary><span>Can I book a one-time cleanup?</span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0F4A2F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></summary>
-          <p>Yes. Pick "One-time leaf cleanup" in the form, or tell us when we call.</p>
+          <p>Yes. Pick "Final cleanup before winter" in the form, or tell us when we call.</p>
         </details>
         <details class="faq">
           <summary><span>Do you offer seasonal service?</span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0F4A2F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></summary>
@@ -246,7 +247,7 @@ import { RATING, REVIEW_COUNT, REVIEWS_URL } from '../../lib/reviews';
         {offer && (
         <details class="faq">
           <summary><span>How does the 20% new client offer work?</span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0F4A2F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></summary>
-          <p>If you are new to Eurostyle Landscape, you get 20% off your first leaf cleanup with us. Send the form or call to book your free estimate.</p>
+          <p>If you are new to Eurostyle Landscape, you get 20% off your first landscape cleanup with us. Send the form or call to book your free estimate.</p>
         </details>
         )}
       </div>
@@ -260,10 +261,10 @@ import { RATING, REVIEW_COUNT, REVIEWS_URL } from '../../lib/reviews';
     <svg class="leaf " style="left:88%;top:20%;width:24px;height:24px;--r:30deg;animation-delay:3s" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,1 13.6,5.5 16.5,4 16,8 20.5,6.8 19,10.5 23,12 19,13.6 20,17 15.6,15.6 13,18.2 12.6,20 11.4,20 11,18.2 8.4,15.6 4,17 5,13.6 1,12 5,10.5 3.5,6.8 8,8 7.5,4 10.4,5.5" fill="#B9BB4A"></polygon><path d="M12 19.5V23.5" stroke="#B9BB4A" stroke-width="1.4" stroke-linecap="round"></path></svg>
     <svg class="leaf d" style="left:80%;top:74%;width:28px;height:28px;--r:60deg;animation-delay:5s" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,1 13.6,5.5 16.5,4 16,8 20.5,6.8 19,10.5 23,12 19,13.6 20,17 15.6,15.6 13,18.2 12.6,20 11.4,20 11,18.2 8.4,15.6 4,17 5,13.6 1,12 5,10.5 3.5,6.8 8,8 7.5,4 10.4,5.5" fill="#E8902A"></polygon><path d="M12 19.5V23.5" stroke="#E8902A" stroke-width="1.4" stroke-linecap="round"></path></svg>
     <div class="wrap">
-      <span class="brushf">All Fall Long.</span>
-      <h2>Don't let the leaves<br><span>pile up.</span></h2>
+      <span class="brushf">Before the cold sets in.</span>
+      <h2>Get your yard<br><span>cleaned up.</span></h2>
       <p>Free estimate, one-time or seasonal service.</p>
-      <OfferLine text="New clients save 20% on their first leaf cleanup." />
+      <OfferLine text="New clients save 20% on their first landscape cleanup." />
       <div class="final-btns">
         <a href="#quote" class="btn-gold">Get my free estimate <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"></path></svg></a>
         <a href="tel:+17328039646" class="btn-line" data-track-location="final_cta"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"></path></svg><span>Call (732) 803-9646</span></a>
