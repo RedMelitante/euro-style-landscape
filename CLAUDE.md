@@ -168,9 +168,21 @@ token, build and push, and the owner deploys from their computer.
   and have no street address or HIC number: the live site's Eurostyle name, address and HIC number win (rule 1). The
   page bodies were re-converted from the Dec 2 designs and those live edits re-applied (`Eurostyle`, the HIC number in
   the licensed-and-insured answers, `{LOCATION}` on Home); Contact keeps its live body.
+- SEO update (Dec 16 2026, `SEO-UPDATE-DEC16.md`): `alternateName` ["Euro Style Landscape", "Euro Style"] on the business
+  JSON-LD (`business()` and the guides' publisher), homepage title "Eurostyle Landscape | Landscaping Company in
+  Sayreville, NJ" plus WebSite JSON-LD, the 19 town titles and metas in `src/data/towns.json`, "snow removal" linked to
+  `/services/snow-removal` in the home and town services FAQs. Held back at the owner's request (Dec 16): the Snow
+  removal page part (three new sections #who, #options, #work, 9 FAQs, new meta description); the snow page is as
+  before. The Dec 16 designs' footer ("Powered by Digital Services Master", copyright without the business
+  name or HIC number) was not part of the listed changes and was not applied.
 - `/privacy-policy` and `/terms` use `BaseLayout minimal` (logo + "Back to website"); keep their live text.
 
-## Open items (as of 2026-12-02)
+## Open items (as of 2026-12-16)
+
+- Not yet applied (Dec 16 handoff, section 5): the new Snow removal page sections, FAQs and meta. Before adding them,
+  the client confirms per-storm snow service, plowing for residential driveways, and the "every time it snows"
+  seasonal-contract wording (same text as the snow ad pages).
+- After the Dec 16 update goes live: request indexing for the home page and the 19 town pages.
 
 - Client to confirm (update 10): that he builds decks (decks aren't on his list of construction services, but the
   new /services/decks page and the "Deck installation" form option say he does), and whether he offers lawn aeration
