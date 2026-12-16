@@ -38,7 +38,8 @@ On Windows PowerShell use `npm.cmd` / `npx.cmd`.
    - phone taps send GA4 `click_to_call` (a key event) and Meta `Contact`
    - Microsoft Clarity (project "Eurostyle Landscape", `CLARITY_ID` in `src/lib/site.ts`, loaded by
      `src/components/Tracking.astro` on every page including `/lp/*`) runs only on the hostname eurostylelandscape.com,
-     so local and preview builds don't record sessions. Live since 2026-12-16 (PR #12)
+     so local and preview builds don't record sessions. Live since 2026-12-16 (PR #12); the privacy policy's
+     "Advertising and analytics" section describes it (added 2026-12-16 at the owner's request)
    - the bot trap field is `website`; every lead form also has Cloudflare Turnstile and a hidden `ts` (page-load time),
      both from `src/components/Turnstile.astro` (site key hardcoded there). `/api/lead` drops a filled `website` or a
      form sent under 3 seconds after page load with a quiet 200, and verifies the Turnstile token with the
@@ -182,8 +183,6 @@ token, build and push, and the owner deploys from their computer.
 
 ## Open items (as of 2026-12-16)
 
-- Privacy policy: add Microsoft Clarity (session recordings and heatmaps) next to the Meta Pixel and Google Analytics,
-  once the client approves the wording. Clarity is live without it.
 - Not yet applied (Dec 16 handoff, section 5): the new Snow removal page sections, FAQs and meta. Before adding them,
   the client confirms per-storm snow service, plowing for residential driveways, and the "every time it snows"
   seasonal-contract wording (same text as the snow ad pages).
