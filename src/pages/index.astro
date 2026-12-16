@@ -19,12 +19,20 @@ const jsonLd = {
         })),
       },
     }),
+    {
+      '@type': 'WebSite',
+      '@id': new URL('/#website', site).href,
+      name: 'Eurostyle Landscape',
+      alternateName: 'Euro Style',
+      url: site.href,
+      publisher: { '@id': new URL('/#business', site).href },
+    },
     faqPage('home'),
   ],
 };
 ---
 <BaseLayout
-  title="Landscaping Company in Sayreville, NJ | Eurostyle Landscape"
+  title="Eurostyle Landscape | Landscaping Company in Sayreville, NJ"
   description="European-style patios, retaining walls, decks, planting and garden care — designed and built by one local team. Book a free on-site consultation."
   current="home"
   ogPhoto="front-lawn-beds.jpg"

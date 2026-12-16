@@ -26,6 +26,7 @@ export function business(site: URL, extra: Record<string, unknown> = {}) {
     '@type': 'LandscapingBusiness',
     '@id': new URL('/#business', site).href,
     name: 'Eurostyle Landscape',
+    alternateName: ['Euro Style Landscape', 'Euro Style'],
     legalName: 'SN Landscaping LLC',
     url: site.href,
     telephone: '+1-732-803-9646',
