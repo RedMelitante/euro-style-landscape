@@ -54,6 +54,12 @@ export const BUDGETS = ['Under $5k', '$5k – $15k', '$15k – $30k', '$30k+', '
  */
 export const GHL_CHAT_WIDGET_ID = '6aee2b493c83530a42d5c594';
 
+/**
+ * Microsoft Clarity project "Eurostyle Landscape" (heatmaps and session recordings), loaded on every page by
+ * src/components/Tracking.astro. Public, like the chat widget ID. Empty string = Clarity off.
+ */
+export const CLARITY_ID = 'zu0svfj3lj';
+
 /** Social profiles: footer icons and `sameAs` in the LandscapingBusiness JSON-LD (UPDATE-6-REDESIGN.md §6). */
 export const SOCIAL = [
   { name: 'Facebook', href: 'https://www.facebook.com/p/EuroStyle-Landscape-61579931630985/' },

@@ -1,6 +1,8 @@
 ---
 // Meta Pixel, GA4 and Google Ads. Each loads only when its ID env var is set
 // (HANDOFF §6 — IDs still to come, never hard-coded).
+// Microsoft Clarity loads when CLARITY_ID is set (src/lib/site.ts), and only on the live domain,
+// so local and preview builds stay out of the recordings.
 // window.esTrack.lead() is called by the quote forms after the server accepts a
 // lead; tel: clicks fire Contact / call conversions. Elements with
 // data-track="quote_click" or "estimate_click" (campaign pages) fire a custom event,
@@ -14,6 +16,7 @@ import {
   PUBLIC_GADS_LEAD_LABEL as adsLeadLabel,
   PUBLIC_GADS_CALL_LABEL as adsCallLabel,
 } from 'astro:env/client';
+import { CLARITY_ID as clarityId } from '../lib/site';
 
 const gtagId = ga4Id || adsId;
 const cfg = {
@@ -28,6 +31,13 @@ const cfg = {
     !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
     fbq('init', pixelId);
     fbq('track', 'PageView');
+  </script>
+)}
+{clarityId && (
+  <script is:inline define:vars={{ clarityId }}>
+    if (location.hostname === 'eurostylelandscape.com') {
+      (function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src='https://www.clarity.ms/tag/'+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y)})(window,document,'clarity','script',clarityId);
+    }
   </script>
 )}
 {gtagId && <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${gtagId}`}></script>}
