@@ -16,7 +16,7 @@ const jsonLd = {
       name: 'Landscaping guides for NJ homeowners',
       description,
       url: new URL('/guides', site).href,
-      publisher: { '@type': 'LandscapingBusiness', '@id': new URL('/#business', site).href, name: 'Eurostyle Landscape', url: site.href },
+      publisher: { '@type': 'LandscapingBusiness', '@id': new URL('/#business', site).href, name: 'Eurostyle Landscape', alternateName: ['Euro Style Landscape', 'Euro Style'], url: site.href },
       hasPart: guides.map((g) => ({ '@type': 'Article', headline: g.headline, url: new URL(guideHref(g.slug), site).href })),
     },
     breadcrumbs(site, ['Guides', '/guides']),

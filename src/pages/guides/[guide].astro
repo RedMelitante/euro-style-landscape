@@ -33,7 +33,7 @@ const jsonLd = {
       url,
       mainEntityOfPage: url,
       inLanguage: 'en-US',
-      publisher: { '@type': 'LandscapingBusiness', '@id': new URL('/#business', site).href, name: 'Eurostyle Landscape', url: site.href },
+      publisher: { '@type': 'LandscapingBusiness', '@id': new URL('/#business', site).href, name: 'Eurostyle Landscape', alternateName: ['Euro Style Landscape', 'Euro Style'], url: site.href },
     },
     breadcrumbs(site, ['Guides', '/guides'], [guide.headline, guideHref(guide.slug)]),
     faqPage(`guide-${guide.key}`),
