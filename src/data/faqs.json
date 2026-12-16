@@ -763,23 +763,11 @@
   "snow-removal": [
     {
       "q": "What snow removal services do you offer?",
-      "a": "Lot and driveway plowing, sidewalk and entrance shoveling, salting and de-icing, and seasonal or per-storm snow removal."
+      "a": "Lot and driveway plowing, sidewalk and entrance shoveling, salting and de-icing, and seasonal snow contracts."
     },
     {
       "q": "Do you offer seasonal snow contracts?",
       "a": "Yes. A seasonal contract covers snow removal for the whole season, so it's planned before the first storm."
-    },
-    {
-      "q": "Can I book snow removal per storm?",
-      "a": "Yes. Book us storm by storm when you need it, or set up a seasonal contract so your property is covered all winter."
-    },
-    {
-      "q": "Do you clear snow for homes and businesses?",
-      "a": "Yes. Driveways, walkways, steps and entrances for homeowners, and parking lots, sidewalks and entrances for commercial buildings, plazas and churches."
-    },
-    {
-      "q": "Do you salt and de-ice?",
-      "a": "Yes, we salt and de-ice driveways, walks, lots and entrances."
     },
     {
       "q": "Can you look after the property the rest of the year too?",
@@ -795,7 +783,7 @@
     },
     {
       "q": "Which areas do you serve?",
-      "a": "We're based in Sayreville and work in towns across Middlesex, Monmouth and Union counties, including Old Bridge, East Brunswick, Woodbridge, Marlboro and Freehold. See the full list under “Snow removal in your town”."
+      "a": "We're based in Sayreville and work in towns across Middlesex, Monmouth and Union counties, including Old Bridge, East Brunswick, Woodbridge, Marlboro and Freehold."
     }
   ],
   "services": [
