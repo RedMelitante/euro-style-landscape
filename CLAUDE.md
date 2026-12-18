@@ -36,6 +36,10 @@ On Windows PowerShell use `npm.cmd` / `npx.cmd`.
      (`property_type`: Home / Commercial property); `/api/lead` checks the value but accepts a lead without it, so a
      page cached from before the field still gets through
    - phone taps send GA4 `click_to_call` (a key event) and Meta `Contact`
+   - Microsoft Clarity (project "Eurostyle Landscape", `CLARITY_ID` in `src/lib/site.ts`, loaded by
+     `src/components/Tracking.astro` on every page including `/lp/*`) runs only on the hostname eurostylelandscape.com,
+     so local and preview builds don't record sessions. Live since 2026-12-16 (PR #12); the privacy policy's
+     "Advertising and analytics" section describes it (added 2026-12-16 at the owner's request)
    - the bot trap field is `website`; every lead form also has Cloudflare Turnstile and a hidden `ts` (page-load time),
      both from `src/components/Turnstile.astro` (site key hardcoded there). `/api/lead` drops a filled `website` or a
      form sent under 3 seconds after page load with a quiet 200, and verifies the Turnstile token with the
