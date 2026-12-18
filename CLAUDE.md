@@ -179,10 +179,19 @@ token, build and push, and the owner deploys from their computer.
   removal page part (three new sections #who, #options, #work, 9 FAQs, new meta description); the snow page is as
   before. The Dec 16 designs' footer ("Powered by Digital Services Master", copyright without the business
   name or HIC number) was not part of the listed changes and was not applied.
+- Town pages update (Dec 18 2026, `TOWN-PAGES-UPDATE-DEC18.md`): project spotlights (#spotlight) on Sayreville, Perth
+  Amboy, New Brunswick, South River, Monroe and Edison; Monroe and Edison service sections (#popular); New Brunswick and
+  South River work sections show nearby jobs (captions say the town); 2 new FAQs each on New Brunswick and South River,
+  whose services FAQ answer now uses the shorter list ending "See all services"; town links in the "in your town"
+  sections of 10 service pages. The designs' footer was again not applied.
 - `/privacy-policy` and `/terms` use `BaseLayout minimal` (logo + "Back to website"); keep their live text.
 
-## Open items (as of 2026-12-16)
+## Open items (as of 2026-12-18)
 
+- Client to provide (Dec 18): 2–3 Google reviews from clients in or near Perth Amboy, Sayreville, South River and New
+  Brunswick (first name and town), more job photos from inside Perth Amboy, South River and New Brunswick, case study
+  details for one job per town, and permit and timeline answers before those FAQs are added. Edison's service list
+  shows "Bush, tree & stump removal" (tree work is still on the client's to-confirm list).
 - Not yet applied (Dec 16 handoff, section 5): the new Snow removal page sections, FAQs and meta. Before adding them,
   the client confirms per-storm snow service, plowing for residential driveways, and the "every time it snows"
   seasonal-contract wording (same text as the snow ad pages).
