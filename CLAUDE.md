@@ -107,7 +107,7 @@ token, build and push, and the owner deploys from their computer.
   Google rating line above the submit button and a reviews section; `/lp/leaf-cleanup` has a hero rating line, reviews
   and a "Good to know" FAQ (the offer question follows `NEW_CLIENT_OFFER_ON`); `/free-design-consultation` has the new
   hero, reviews after Before & after, and `ConsultForm` (QuoteForm's `consult` variant: "What's your project?" sent as
-  `service`, optional budget, rating line, "Get My Free Quote") in both places. The ad pages' reviews are the website's
+  `service`, optional budget, rating line, "Book My Free Consultation" since Dec 22) in both places. The ad pages' reviews are the website's
   real Google reviews, word for word (reviewer name + "Google review" only), with no review schema. The rating, count
   and "Read more on Google" link come from `src/data/reviews.json`.
 - `?h=` swaps the headline on `/lp/landscape-cleanup-quote` (`fall`, `overgrown`, `offer`) and the hero on
@@ -131,13 +131,13 @@ token, build and push, and the owner deploys from their computer.
   property refresh, Snow removal, Planting & landscape install, Commercial services. The header Services dropdown is a
   2-column Build / Care grid (`.dd-menu.svc`), and the mobile menu (`.msh`) and footer (`.fth`) have the same headings
   (`serviceGroups` in `src/lib/servicePages.ts`). 19 towns (`src/data/towns.json`). Header, footer, Services page, Home,
-  "Other services" and "Other towns we serve" follow those lists. The header button says "Get a free quote".
+  "Other services" and "Other towns we serve" follow those lists. The header and mobile menu button says "Book a free consultation" (Dec 22).
 - The 19 town pages and About each list all 16 services as cards (same text on every town page); the Construction page
   opens with "Our design and hardscape services" (9 blocks), and the related service pages carry "Recent work nearby" /
   "We work in" lines linking the Monroe, Marlboro, Manalapan, Freehold and East Brunswick pages.
 - The quote form's service options are in `src/data/services.json`; `/api/lead` also accepts the older names in
-  `LEGACY_SERVICES`. `QuoteForm` takes an optional `cta` (submit label, default "Book my free consultation"; the free
-  design consultation page passes "Get a free quote").
+  `LEGACY_SERVICES`. `QuoteForm` takes an optional `cta` (submit label, default "Book my free consultation"; the
+  `consult` variant defaults to "Book My Free Consultation").
 - Each quote form sends a hidden `source` (`home`, `about`, `contact`, `our-work`, `services`, `service-areas`,
   `who-we-serve`, `service-<key>`, `service-area-<town>`); `/api/lead` accepts only those and tags the contact.
   Service pages preselect their service (Commercial: property type).
@@ -184,6 +184,11 @@ token, build and push, and the owner deploys from their computer.
   South River work sections show nearby jobs (captions say the town); 2 new FAQs each on New Brunswick and South River,
   whose services FAQ answer now uses the shorter list ending "See all services"; town links in the "in your town"
   sections of 10 service pages. The designs' footer was again not applied.
+- Consultation buttons (Dec 22 2026, `CONSULTATION-BUTTONS-DEC22.md`, labels only): the header and mobile menu button
+  on every website page (the owner chose every page, not only Home) and the Home hero button say "Book a free
+  consultation"; on `/free-design-consultation` the mobile hero button says "Book a free consultation", the sticky bar
+  "Book my free consultation" (wraps onto two centered lines at 320px), and `ConsultForm` has the heading "Book your
+  free consultation" and the submit button "Book My Free Consultation".
 - `/privacy-policy` and `/terms` use `BaseLayout minimal` (logo + "Back to website"); keep their live text.
 
 ## Open items (as of 2026-12-18)
