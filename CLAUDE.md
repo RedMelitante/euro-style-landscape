@@ -184,6 +184,11 @@ token, build and push, and the owner deploys from their computer.
   South River work sections show nearby jobs (captions say the town); 2 new FAQs each on New Brunswick and South River,
   whose services FAQ answer now uses the shorter list ending "See all services"; town links in the "in your town"
   sections of 10 service pages. The designs' footer was again not applied.
+- Monroe and Edison update (Dec 29 2026, `MONROE-EDISON-UPDATE-DEC29.md`, SEO plan item 4): Monroe has the new hero
+  intro, "Landscape design and hardscaping in Monroe" (#design, before #popular, sidebar "Design & hardscaping") and 2
+  new FAQs (8); Edison has "Clearing overgrown yards in Edison" (#clearing, before #know, sidebar "Clearing overgrown
+  yards"), its "Bush, tree & stump removal" item links to #clearing, and 1 new FAQ (7). New meta descriptions for both
+  in `src/data/towns.json`; titles unchanged. The clearing text covers yard-scale bush, tree and stump removal only.
 - Consultation buttons (Dec 22 2026, `CONSULTATION-BUTTONS-DEC22.md`, labels only): the header and mobile menu button
   on every website page (the owner chose every page, not only Home) and the Home hero button say "Book a free
   consultation"; on `/free-design-consultation` the mobile hero button says "Book a free consultation", the sticky bar
@@ -191,7 +196,12 @@ token, build and push, and the owner deploys from their computer.
   free consultation" and the submit button "Book My Free Consultation".
 - `/privacy-policy` and `/terms` use `BaseLayout minimal` (logo + "Back to website"); keep their live text.
 
-## Open items (as of 2026-12-18)
+## Open items (as of 2026-12-29)
+
+- Client to confirm (Dec 29): whether he does larger lot or land clearing in Edison (the #clearing text covers
+  yard-scale work only), the 12 Monroe and 12 Edison neighborhoods named on those pages, and Google reviews and one
+  case study (problem, materials, timeline, client quote) from Monroe and from Edison.
+- After the Dec 29 update goes live: request indexing for /service-areas/monroe and /service-areas/edison.
 
 - Client to provide (Dec 18): 2–3 Google reviews from clients in or near Perth Amboy, Sayreville, South River and New
   Brunswick (first name and town), more job photos from inside Perth Amboy, South River and New Brunswick, case study
