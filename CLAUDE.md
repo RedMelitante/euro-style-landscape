@@ -235,7 +235,7 @@ token, build and push, and the owner deploys from their computer.
   isn't one of the listed services), any other commercial audiences for Who We Serve (HOAs, retail, offices),
   "Belgian" vs "Belgium" block, whether "Property refresh" stays in the new-client offer, names for the photos
   without owner names, and whether to keep "Eurostyle" inside Jennifer W.'s quote (written as she posted it).
-- Reviews are a snapshot (4.9 from 96, per the Dec 2 handoff). Pulling them live needs a Google Places API key.
+- Reviews are a snapshot (4.9 from 100, per the Dec 29 handoff `REVIEW-COUNT-100-DEC29.md`; count in `src/data/reviews.json`). Pulling them live needs a Google Places API key.
 - The Google Apps Script backup (`docs/google-apps-script-lead-backup.gs`) now has Property type and Source columns;
   paste the new version into the script and redeploy it for the backup sheet to show them.
 - No ads point at the campaign pages yet.
