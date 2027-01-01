@@ -62,7 +62,7 @@ them, so the names always match.
 
 ### Action 2: thank the customer
 **+ → Send Email**
-- **From name:** `Euro Style Landscape`
+- **From name:** `Eurostyle Landscape`
 - **Reply-to:** `seannachajski@eurostylelandscape.com`
 - **Subject:** `Thanks, {{contact.first_name}} – we got your request`
 - **Message:**
@@ -70,12 +70,12 @@ them, so the names always match.
 ```
 Hi {{contact.first_name}},
 
-Thanks for contacting Euro Style Landscape about {{contact.service_requested}}.
+Thanks for contacting Eurostyle Landscape about {{contact.service_requested}}.
 We'll call you to book a time to visit for your free, no-obligation consultation.
 
 If you'd like to talk sooner, call us at (732) 803-9646.
 
-Euro Style Landscape
+Eurostyle Landscape
 Sayreville, NJ · serving Middlesex County
 ```
 
